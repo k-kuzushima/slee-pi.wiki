@@ -1,1 +1,1 @@
-Welcome to the slee-pi wiki!
+ハードウェアおよびソフトウェアの詳細について wiki 形式でまとめています。
